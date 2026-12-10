@@ -274,8 +274,8 @@ elif menu == "Data Diri":
     with col_b:
         st.markdown('<div class="profile-card">', unsafe_allow_html=True)
         st.markdown("### Biodata Mahasiswa")
-        st.write("**Nama Lengkap:** [Isi Nama Lengkap]")
-        st.write("**NIM:** [Isi NIM]")
+        st.write("**Nama Lengkap:** Pavita Early Elita")
+        st.write("**NIM:** 24111500002")
         st.write("**Program Studi:** Teknik Biomedis")
         st.write("**Ringkasan Fitur:** Pengaturan kecerahan & kontras, Histogram Equalization (CLAHE & Standard), serta filter penghalus (Gaussian, Median, Bilateral) dengan perbandingan slider geser dan analisis histogram.")
         st.markdown("</div>", unsafe_allow_html=True)
